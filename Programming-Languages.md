@@ -7,18 +7,18 @@
     -Cuba
     -C#
 -Interpreted (Scripting) Programming
-   -Lua
-   -Python
-   -Julia
-   -HTML
-   -batch
-   -zsh
-   -R
+   - Lua
+   - Python
+   - Julia
+   - HTML
+   - batch
+   - zsh
+   - R
 
 - Database Programming
-   -SQL
--Web design Languages
-   -Julia
-   -JavaScript
-   -HTML
-   -CSS
+   - SQL
+- Web design Languages
+   - Julia
+   - JavaScript
+   - HTML
+   - CSS
